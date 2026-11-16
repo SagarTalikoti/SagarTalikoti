@@ -44,6 +44,16 @@ Built a premium automotive detailing website focused on high-conversion presenta
 
 > 🔗 **Live demo and source code:** (https://obsidianauto.vercel.app/)
 
+## 🤝 SureCollabs — Featured Project
+
+**Influencer Marketing & Brand Collaboration Platform**
+
+A web project focused on connecting brands and creators through a professional collaboration experience.
+
+**Highlights:** modern web design · responsive user experience · brand and creator collaboration
+
+> 🔗 **Live demo and source code:** (https://surecollabs.com/) · [GitHub Repository](https://github.com/SagarTalikoti/SureCollabs)
+
 ## 🚀 More Projects
 
 | Project | What it demonstrates | Link |
