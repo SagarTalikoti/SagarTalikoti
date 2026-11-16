@@ -34,6 +34,16 @@ Recreated an interactive puppy-themed website with a focus on responsive layout,
 
 > 🔗 **Live demo and source code:** (https://teddypuppies.vercel.app/)
 
+## 🚘 Obsidian Auto — Featured Project
+
+**Luxury Automotive Detailing & Surface Preservation Website**
+
+Built a premium automotive detailing website focused on high-conversion presentation, polished interactions, responsive experiences, and performance.
+
+**Highlights:** React 19 · TypeScript · Vite · Tailwind CSS · Framer Motion · responsive image optimization · Vercel Analytics
+
+> 🔗 **[View Live Website](https://obsidianauto.vercel.app/)** · [View Source Code](https://github.com/SagarTalikoti/Automotive-Detailing)
+
 ## 🚀 More Projects
 
 | Project | What it demonstrates | Link |
