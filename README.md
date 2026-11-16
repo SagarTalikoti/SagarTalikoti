@@ -42,7 +42,7 @@ Built a premium automotive detailing website focused on high-conversion presenta
 
 **Highlights:** React 19 · TypeScript · Vite · Tailwind CSS · Framer Motion · responsive image optimization · Vercel Analytics
 
-> 🔗 **[View Live Website](https://obsidianauto.vercel.app/)** · [View Source Code](https://github.com/SagarTalikoti/Automotive-Detailing)
+> 🔗 **Live demo and source code:** (https://obsidianauto.vercel.app/)
 
 ## 🚀 More Projects
 
