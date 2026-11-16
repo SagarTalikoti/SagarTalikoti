@@ -46,13 +46,13 @@ Built a premium automotive detailing website focused on high-conversion presenta
 
 ## 🤝 SureCollabs — Featured Project
 
-**Influencer Marketing & Brand Collaboration Platform**
+**Premium Global Software & Technology Agency**
 
-A web project focused on connecting brands and creators through a professional collaboration experience.
+A technology agency focused on turning ambitious ideas into powerful digital products. SureCollabs offers full-cycle custom software development, web engineering, mobile applications, AI workflow automation, and scalable cloud solutions for startups and businesses.
 
-**Highlights:** modern web design · responsive user experience · brand and creator collaboration
+**Highlights:** custom software development · web & mobile applications · AI workflow automation · cloud solutions · digital product engineering
 
-> 🔗 **Live demo and source code:** (https://surecollabs.com/) · [GitHub Repository](https://github.com/SagarTalikoti/SureCollabs)
+> 🔗 **Live demo and source code:** (https://surecollabs.com/)
 
 ## 🚀 More Projects
 
