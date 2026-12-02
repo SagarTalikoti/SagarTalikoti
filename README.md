@@ -8,6 +8,7 @@
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2600&pause=900&color=8B5CF6&center=true&vCenter=true&width=650&lines=Building+interactive+web+experiences;Developing+APIs+and+backend+services;Exploring+DevOps+and+AI+automation" alt="Animated introduction" />
 
 [![Projects](https://img.shields.io/badge/Explore_Projects-7C3AED?style=for-the-badge&logo=github&logoColor=white)](https://github.com/SagarTalikoti?tab=repositories)
+[![Oris Dental](https://img.shields.io/badge/Featured-Oris_Dental-0EA5E9?style=for-the-badge&logo=github&logoColor=white)](#-oris-dental--featured-project)
 [![TeddyPups](https://img.shields.io/badge/Featured-TeddyPups-EC4899?style=for-the-badge&logo=githubsponsors&logoColor=white)](#-teddypups--featured-project)
 [![Tech Stack](https://img.shields.io/badge/View-Tech_Stack-0891B2?style=for-the-badge&logo=stackshare&logoColor=white)](#-tech-stack)
 
@@ -23,6 +24,16 @@ I'm a Computer Science graduate interested in developing **responsive websites, 
 - ⚙️ **Backend:** REST APIs, application logic, and databases
 - 🐳 **DevOps:** Docker, Linux, and development workflows
 - 🤖 **Automation:** n8n and AI-assisted development
+
+## 🦷 Oris Dental — Featured Project
+
+**Modern Dental Clinic Website & Patient Experience**
+
+Designed and developed a polished, responsive website for a dental clinic, focused on presenting treatments clearly, building patient trust, and encouraging appointment bookings.
+
+**Highlights:** responsive mobile-first design · dental treatment presentation · appointment-focused calls to action · visual patient experience · image and loading performance optimization
+
+> 🔗 **[Live website](https://orisdental.vercel.app/) · [Source code](https://github.com/SagarTalikoti/Oris-Dental)**
 
 ## 🐶 TeddyPups — Featured Project
 
