@@ -8,7 +8,7 @@
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2600&pause=900&color=8B5CF6&center=true&vCenter=true&width=650&lines=Building+interactive+web+experiences;Developing+APIs+and+backend+services;Exploring+DevOps+and+AI+automation" alt="Animated introduction" />
 
 [![Projects](https://img.shields.io/badge/Explore_Projects-7C3AED?style=for-the-badge&logo=github&logoColor=white)](https://github.com/SagarTalikoti?tab=repositories)
-[![Oris Dental](https://img.shields.io/badge/Featured-Oris_Dental-0EA5E9?style=for-the-badge&logo=github&logoColor=white)](#-oris-dental--featured-project)
+[![ViralLens](https://img.shields.io/badge/Featured-ViralLens-7C3AED?style=for-the-badge&logo=github&logoColor=white)](#-virallens--featured-project)
 [![TeddyPups](https://img.shields.io/badge/Featured-TeddyPups-EC4899?style=for-the-badge&logo=githubsponsors&logoColor=white)](#-teddypups--featured-project)
 [![Tech Stack](https://img.shields.io/badge/View-Tech_Stack-0891B2?style=for-the-badge&logo=stackshare&logoColor=white)](#-tech-stack)
 
@@ -24,6 +24,16 @@ I'm a Computer Science graduate interested in developing **responsive websites, 
 - ⚙️ **Backend:** REST APIs, application logic, and databases
 - 🐳 **DevOps:** Docker, Linux, and development workflows
 - 🤖 **Automation:** n8n and AI-assisted development
+
+## 📄 ViralLens — Featured Project
+
+**AI-Powered Chat With Your Documents**
+
+Built a document intelligence platform that lets users upload documents and ask questions through grounded AI chat. It combines hybrid retrieval, document processing, OCR, and evidence-backed answers with citations.
+
+**Highlights:** Next.js 15 · Express + TypeScript · PostgreSQL + pgvector · Clerk authentication · hybrid RAG · multi-format document ingestion · OCR for scanned PDFs and images · source citations
+
+> 🔗 **[Live application](https://virallense.vercel.app/) · [Source code](https://github.com/SagarTalikoti/Virallens-Chat-With-Your-Documents.)**
 
 ## 🦷 Oris Dental — Featured Project
 
