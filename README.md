@@ -18,7 +18,7 @@
 
 ## 👨‍💻 About Me
 
-I'm a Computer Science graduate interested in developing **responsive websites, practical backend services, and automation workflows**. I enjoy translating ideas into working products, learning modern tools, and improving user experiences.
+I'm a Information Science graduate interested in developing **responsive websites, practical backend services, and automation workflows**. I enjoy translating ideas into working products, learning modern tools, and improving user experiences.
 
 - 🎨 **Frontend:** responsive design, interactivity, and animations
 - ⚙️ **Backend:** REST APIs, application logic, and databases
